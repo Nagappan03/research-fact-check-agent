@@ -19,5 +19,10 @@
   "Semantic caching: skipping the model call when you've already answered the question",
   "Prompt versioning and regression testing: treating prompts like code",
   "PII and data privacy: what you should never send to an LLM API",
-  "Feedback loops: turning thumbs up and down into better evals"
+  "Feedback loops: turning thumbs up and down into better evals",
+  "Retrieval evals: measuring whether your RAG finds the right chunks before you blame the model",
+  "Query rewriting: why the user's question is rarely the best search query",
+  "Batch processing: cutting AI costs in half for work nobody is waiting on",
+  "Latency budgets: where the seconds go in an AI request and which ones you can cut",
+  "Checkpointing agents: so a failure at step 40 doesn't send you back to step 1"
 ]

@@ -21,3 +21,4 @@ date,topic,inputTokens,outputTokens,searches,cost
 2026-11-10,"Prompt versioning and regression testing: treating prompts like code",33181,1780,3,0.114162
 2026-11-11,"PII and data privacy: what you should never send to an LLM API",46175,2309,2,0.135440
 2026-11-12,"Feedback loops: turning thumbs up and down into better evals",44948,1936,2,0.129256
+2026-12-01,"Retrieval evals: measuring whether your RAG finds the right chunks before you blame the model",62769,2870,3,0.184238

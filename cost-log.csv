@@ -23,3 +23,4 @@ date,topic,inputTokens,outputTokens,searches,cost
 2026-11-12,"Feedback loops: turning thumbs up and down into better evals",44948,1936,2,0.129256
 2026-12-01,"Retrieval evals: measuring whether your RAG finds the right chunks before you blame the model",62769,2870,3,0.184238
 2026-12-02,"Query rewriting: why the user's question is rarely the best search query",63347,2322,2,0.169914
+2026-12-03,"Batch processing: cutting AI costs in half for work nobody is waiting on",54765,2073,2,0.150260

@@ -25,3 +25,4 @@ date,topic,inputTokens,outputTokens,searches,cost
 2026-12-02,"Query rewriting: why the user's question is rarely the best search query",63347,2322,2,0.169914
 2026-12-03,"Batch processing: cutting AI costs in half for work nobody is waiting on",54765,2073,2,0.150260
 2026-12-04,"Latency budgets: where the seconds go in an AI request and which ones you can cut",73134,3547,3,0.211738
+2026-12-08,"Checkpointing agents: so a failure at step 40 doesn't send you back to step 1",44418,2325,2,0.132086
